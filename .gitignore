@@ -1,0 +1,11 @@
+# Dataset files (large CSVs downloaded from Kaggle/OpenML)
+creditcard.csv
+*.csv
+
+# Jupyter / Python artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
